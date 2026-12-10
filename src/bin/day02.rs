@@ -48,7 +48,6 @@ fn main() {
         }
     }
 
-
     println!("Day_02_Answer_1: {}", result_one);
     println!("Day_02_Answer_2: {}", result_two);
 }
